@@ -1,0 +1,10 @@
+# PlatformIO rác
+.pio/
+.vscode/
+
+# Hệ điều hành sinh ra
+.DS_Store
+Thumbs.db
+
+# Workspace file (không cần đưa lên)
+*.code-workspace
